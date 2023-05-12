@@ -1,4 +1,4 @@
-# WTF is a DI Container and how Laravel and Symfony does all this magic
+# WTF is a DI Container and how Laravel  does all this magic
 
 ### First we need to understand what is Dependency Injection: 
 This article sums it up: [Dependency Injection and Service Container in Laravel](https://www.codemag.com/Article/2212041/Dependency-Injection-and-Service-Container-in-Laravel)
@@ -45,7 +45,7 @@ For implementing a dependency injection container, we need to rely on the Four M
    injection container. Its responsibility is to manage object instantiation and keep track of their 
    dependencies.
 
-## How Laravel and Symfony does all this magic (they're not equal, but kinda similar)
+## How Laravel does all this magic (they're not equal, but kinda similar)
 
 Laravel comes with a Service Container that's responsible for managing dependencies in the application and injecting them wherever needed. 
 
