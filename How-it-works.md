@@ -1,1 +1,0 @@
-# **This wiki is for my own documentation of the process, just for study.**
